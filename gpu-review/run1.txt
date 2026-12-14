@@ -1,0 +1,86 @@
+Base 81f5a909e26fbf9e34f89bbfd93fa336d5a29f50 candidate 03f249d7078b59252771cbb185aa85517e047992
+Running bloom
+Bloom smoothing False
+NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2
+(1920, 1080) max 0.0 mean 0.0 changed 0
+median ms 0.06419 0.06178
+(2560, 1440) max 0.0 mean 0.0 changed 0
+median ms 0.11644 0.11215
+(3840, 2160) max 0.0 mean 0.0 changed 0
+median ms 0.18295 0.1812
+(1366, 768) max 0.0 mean 0.0 changed 0
+(3440, 1440) max 0.0 mean 0.0 changed 0
+Running bloom --smooth
+Bloom smoothing True
+NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2
+(1920, 1080) max 0.0 mean 0.0 changed 0
+(2560, 1440) max 0.0 mean 0.0 changed 0
+(3840, 2160) max 0.0 mean 0.0 changed 0
+(1366, 768) max 0.0 mean 0.0 changed 0
+(3440, 1440) max 0.0 mean 0.0 changed 0
+Running ssr
+NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2
+SSR -1 0 1342523 0.25681 0.23637
+SSR -1 1 783220 0.92766 0.92551
+SSR -1 2 2064152 0.20595 0.22269
+SSR 1 0 1337559 0.50856 0.47022
+SSR 1 1 314098 1.43548 1.4343
+SSR 1 2 2061730 0.39021 0.35965
+Running shafts
+NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2
+48 pixel comparisons passed
+shadow calls for distances 0,2,8 then occluded: 3.0
+0 8 0.10976 0.08904
+0 60 0.22769 0.20326
+0 1000000.0 0.32644 0.36652
+1 8 0.21779 0.15424
+1 60 1.11599 0.85662
+1 1000000.0 2.60746 2.62883
+Running clouds
+NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2
+162 color/alpha/depth comparisons passed
+1 65 1.0 0.10904 0.09339
+1 192 1.0 0.14334 0.13868
+1 293 0.9 0.11162 0.09588
+1 65 0.1 0.08352 0.08382
+2 65 1.0 0.14469 0.12647
+2 192 1.0 0.22845 0.21646
+2 293 0.9 0.14633 0.12875
+2 65 0.1 0.0838 0.0838
+3 65 1.0 0.20228 0.18783
+3 192 1.0 0.32565 0.31466
+3 293 0.9 0.21837 0.20129
+3 65 0.1 0.08381 0.08379
+Running reflections
+NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2
+flat blur/gap [25.  5.] [25.  0.]
+edges blur/gap [25.  5.] [13.61333  0.     ]
+reject blur/gap [25.  5.] [13.008295  0.      ]
+depth blur/gap [25.  5.] [14.977334  0.      ]
+glass blur/gap [0. 5.] [0. 5.]
+mixed blur/gap [13.570601   4.7685184] [3.9222608 1.5914352]
+off blur/gap [0. 5.] [0. 0.]
+140 pixel comparisons passed
+mixed 0 no-depth-check 0.25937 0.21865 0.21774
+mixed 1 depth-check 0.43415 0.3191 0.30212
+mixed 2 no-depth-check 0.28349 0.25146 0.24612
+mixed 0 depth-check 0.40116 0.27538 0.27262
+glass 1 depth-check 0.10678 0.10322 0.1041
+glass 2 no-depth-check 0.09406 0.09421 0.09374
+flat 0 no-depth-check 0.36218 0.35991 0.3579
+flat 1 depth-check 0.67646 0.56151 0.53128
+flat 2 no-depth-check 0.36518 0.36287 0.35825
+flat 0 depth-check 0.65286 0.52356 0.52294
+edges 0 no-depth-check 0.3621 0.27182 0.27009
+edges 1 depth-check 0.62494 0.4853 0.44722
+edges 2 no-depth-check 0.36674 0.27803 0.26957
+edges 0 depth-check 0.60041 0.44899 0.44501
+depth 0 no-depth-check 0.36204 0.3605 0.35849
+depth 1 depth-check 0.67672 0.51514 0.47922
+depth 2 no-depth-check 0.36591 0.36458 0.35816
+depth 0 depth-check 0.65353 0.47906 0.47662
+reject 0 no-depth-check 0.36302 0.28586 0.28442
+reject 1 depth-check 0.64542 0.50679 0.47843
+reject 2 no-depth-check 0.36634 0.29271 0.28545
+reject 0 depth-check 0.62064 0.4709 0.4683
+All six comparisons passed.
